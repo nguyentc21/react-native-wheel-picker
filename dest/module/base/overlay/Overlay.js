@@ -5,7 +5,7 @@ const Overlay = ({
   overlayItemStyle
 }) => {
   return /*#__PURE__*/React.createElement(View, {
-    style: [styles.overlayContainer],
+    style: [StyleSheet.absoluteFill, styles.overlayContainer],
     pointerEvents: 'none'
   }, /*#__PURE__*/React.createElement(View, {
     style: [styles.selection, {
@@ -15,7 +15,6 @@ const Overlay = ({
 };
 const styles = StyleSheet.create({
   overlayContainer: {
-    ...StyleSheet.absoluteFillObject,
     justifyContent: 'center',
     alignItems: 'center'
   },

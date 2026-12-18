@@ -12,7 +12,7 @@ const Overlay = ({
   overlayItemStyle
 }) => {
   return /*#__PURE__*/_react.default.createElement(_reactNative.View, {
-    style: [styles.overlayContainer],
+    style: [_reactNative.StyleSheet.absoluteFill, styles.overlayContainer],
     pointerEvents: 'none'
   }, /*#__PURE__*/_react.default.createElement(_reactNative.View, {
     style: [styles.selection, {
@@ -22,7 +22,6 @@ const Overlay = ({
 };
 const styles = _reactNative.StyleSheet.create({
   overlayContainer: {
-    ..._reactNative.StyleSheet.absoluteFillObject,
     justifyContent: 'center',
     alignItems: 'center'
   },
